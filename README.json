@@ -15,11 +15,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-28T17:38:19Z",
-            "open_issues": 171,
+            "last_commit": "2026-11-29T17:57:30Z",
+            "open_issues": 172,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80544,
+            "stars": 80554,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -45,7 +45,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74930,
+            "stars": 74939,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:31.641Z"
@@ -66,7 +66,7 @@
             "open_issues": 90,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29239,
+            "stars": 29245,
             "topics": [
               "awesome",
               "awesome-list",
@@ -94,10 +94,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-24T07:55:20Z",
-            "open_issues": 43,
+            "open_issues": 44,
             "owner": "EthicalML",
             "repo": "awesome-production-machine-learning",
-            "stars": 21127,
+            "stars": 21129,
             "topics": [
               "awesome",
               "awesome-list",
@@ -138,7 +138,7 @@
             "open_issues": 47,
             "owner": "kjw0612",
             "repo": "awesome-deep-vision",
-            "stars": 11197,
+            "stars": 11196,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:31.641Z"
@@ -159,7 +159,7 @@
             "open_issues": 21,
             "owner": "timzhang642",
             "repo": "3D-Machine-Learning",
-            "stars": 10236,
+            "stars": 10237,
             "topics": [
               "3d",
               "3d-reconstruction",
@@ -218,7 +218,7 @@
             "open_issues": 54,
             "owner": "kiloreux",
             "repo": "awesome-robotics",
-            "stars": 7331,
+            "stars": 7334,
             "topics": [
               "robotics"
             ]
@@ -295,7 +295,7 @@
             "open_issues": 20,
             "owner": "nashory",
             "repo": "gans-awesome-applications",
-            "stars": 5106,
+            "stars": 5107,
             "topics": [
               "applications",
               "curated-list",
@@ -351,7 +351,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-06-03T15:17:31Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "jphall663",
             "repo": "awesome-machine-learning-interpretability",
             "stars": 4089,
@@ -486,7 +486,7 @@
             "open_issues": 10,
             "owner": "hoya012",
             "repo": "awesome-anomaly-detection",
-            "stars": 2925,
+            "stars": 2926,
             "topics": [
               "anomaly",
               "anomaly-detection",
@@ -581,7 +581,7 @@
             "open_issues": 7,
             "owner": "vsitzmann",
             "repo": "awesome-implicit-representations",
-            "stars": 2658,
+            "stars": 2659,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:31.641Z"
@@ -759,7 +759,7 @@
             "open_issues": 16,
             "owner": "tstanislawek",
             "repo": "awesome-document-understanding",
-            "stars": 1545,
+            "stars": 1544,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1119,7 +1119,7 @@
             "open_issues": 3,
             "owner": "mint-lab",
             "repo": "awesome-robotics-datasets",
-            "stars": 519,
+            "stars": 520,
             "topics": [
               "computer-vision",
               "dataset",
@@ -1568,7 +1568,7 @@
                 "open_issues": 6,
                 "owner": "openMVG",
                 "repo": "awesome_3DReconstruction_list",
-                "stars": 4443,
+                "stars": 4442,
                 "topics": [
                   "3d-reconstruction",
                   "awesome-list",
@@ -1728,7 +1728,7 @@
                     "open_issues": 193,
                     "owner": "uzh-rpg",
                     "repo": "rpg_svo",
-                    "stars": 2239,
+                    "stars": 2238,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:31.641Z"
@@ -1899,7 +1899,7 @@
                     "open_issues": 122,
                     "owner": "raulmur",
                     "repo": "ORB_SLAM",
-                    "stars": 1639,
+                    "stars": 1638,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:31.641Z"
@@ -2086,7 +2086,7 @@
                 "open_issues": 31,
                 "owner": "karpathy",
                 "repo": "neuraltalk",
-                "stars": 5515,
+                "stars": 5514,
                 "topics": []
               },
               "first_seen": "2026-10-03T04:37:20.212Z"
@@ -2114,7 +2114,7 @@
                 "open_issues": 47,
                 "owner": "kjw0612",
                 "repo": "awesome-deep-vision",
-                "stars": 11197,
+                "stars": 11196,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:28:31.641Z"
@@ -2142,7 +2142,7 @@
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74930,
+                "stars": 74939,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:28:31.641Z"
@@ -2204,7 +2204,7 @@
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74930,
+                "stars": 74939,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:28:31.641Z"
@@ -2225,7 +2225,7 @@
                 "open_issues": 90,
                 "owner": "ChristosChristofidis",
                 "repo": "awesome-deep-learning",
-                "stars": 29239,
+                "stars": 29245,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2250,7 +2250,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:20:02.313Z",
+    "last_updated": "2026-11-29T20:41:58.473Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome computer vision resources",
@@ -2262,7 +2262,7 @@
       "open_issues": 97,
       "owner": "jbhuang0604",
       "repo": "awesome-computer-vision",
-      "stars": 23672,
+      "stars": 23671,
       "topics": []
     },
     "original_repository_sha": "9b82b1645aecdc9b895fc378d5209a9f6672bb15",
